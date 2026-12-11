@@ -46,9 +46,9 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/Harshit-888/Campus-Toolkit"><img src="./assets/projects/campus-toolkit.jpg" width="100%" alt="Campus Toolkit"/></a>
-      <br/><b>🎓 Campus Toolkit</b><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" height="34" alt="Next.js"/>
+      <a href="https://github.com/Harshit-888/1Share"><img src="./assets/projects/1share.jpg" width="100%" alt="1Share"/></a>
+      <br/><b>📡 1Share — Android FTP Server</b><br/>
+      <img src="https://skillicons.dev/icons?i=rust,kotlin,android" height="34" alt="Rust Kotlin Android"/>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Harshit-888/Student-Profile"><img src="./assets/projects/student-profile.jpg" width="100%" alt="Student Profile"/></a>
